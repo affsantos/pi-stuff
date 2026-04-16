@@ -1,0 +1,21 @@
+{
+  "name": "pi-stuff",
+  "version": "1.0.0",
+  "description": "A collection of pi extensions — initiative tracker, screenshot picker, and more.",
+  "keywords": ["pi-package"],
+  "author": "Andre Santos",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/affsantos/pi-stuff"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@mariozechner/pi-ai": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions"]
+  }
+}
